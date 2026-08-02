@@ -68,7 +68,9 @@ def _prepare_nav_urls(args: argparse.Namespace) -> List[str]:
 
 def _create_argument_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="canrevan", description="crawl naver news articles"
+        prog="canrevan",
+        description="crawl naver news articles",
+        formatter_class=argparse.ArgumentDefaultsHelpFormatter,
     )
 
     parser.add_argument(
